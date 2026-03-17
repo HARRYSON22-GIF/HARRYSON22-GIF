@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecotourism Settings</title>
+  <link rel="stylesheet" href="setting .css">
+</head>
+<body>
+  <div class="settings-container">
+    <h2>Ecotourism Settings</h2>
+    <form>
+      <Traveler Name>
+      <label for="traveler">Traveler Name</label>
+      <input type="text" id="traveler" placeholder="Enter your name">
+
+      <Preferred Eco Destination >
+      <label for="destination">Preferred Destination</label>
+      <select id="destination">
+        <option value="forest">Rainforest Trek</option>
+        <option value="savannah">Savannah Safari</option>
+        <option value="coastal">Coastal Conservation</option>
+        <option value="mountains">Mountain Hiking</option>
+      </select>
+
+      <Sustainable Travel Options />
+      <div class="checkbox-group">
+        <label>Sustainable Travel Options</label>
+        <input type="checkbox" id="bike" name="eco-options"> Bicycle Tours<br>
+        <input type="checkbox" id="solar" name="eco-options"> Solar-Powered Lodging<br>
+        <input type="checkbox" id="local" name="eco-options"> Support Local Communities<br>
+        <input type="checkbox" id="wildlife" name="eco-options"> Wildlife Conservation Activities
+      </div>
+here
+      <Accommodation Preference >
+      <div class="radio-group">
+        <label>Accommodation Preference</label>
+        <input type="radio" id="eco-lodge" name="accommodation" value="eco-lodge"> Eco-Lodge<br>
+        <input type="radio" id="camping" name="accommodation" value="camping"> Camping<br>
+        <input type="radio" id="homestay" name="accommodation" value="homestay"> Local Homestay
+      </div>
+
+      <Save Button >
+      <button type="submit">Save Ecotourism Settings</button>
+    </form>
+  </div>
+</body>
+</html>
